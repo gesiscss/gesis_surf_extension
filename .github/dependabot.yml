@@ -7,6 +7,14 @@ updates:
     target-branch: "dev"
     open-pull-requests-limit: 5
     groups:
-      npm-all:
+      npm-minor-patch:
         patterns:
           - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      npm-major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
